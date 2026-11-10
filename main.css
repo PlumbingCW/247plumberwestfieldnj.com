@@ -291,3 +291,10 @@ tbody tr:nth-child(even) td{background:var(--soft)}
 @media(max-width:900px){.hero:after,.pagehead:after{background:linear-gradient(180deg,rgba(13,27,42,.86),rgba(13,27,42,.8))}}
 
 .postlist a{padding:0;overflow:hidden}.postlist a img{display:block;width:100%;height:auto;aspect-ratio:640/208;object-fit:cover;background:var(--deep2)}.postlist a b,.postlist a span{padding-left:20px;padding-right:20px}.postlist a b{padding-top:16px}.postlist a span{display:block;padding-bottom:20px}
+
+/* neighborhood pages and homepage neighborhood block */
+.nbhd{margin-top:46px}.nbhd h2{margin-bottom:8px}.nbhd>p{max-width:62ch;margin-bottom:18px}
+.nbhd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;list-style:none;padding:0;margin:0}
+.nbhd-chip{display:block;height:100%;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow)}
+.nbhd-chip:hover{border-color:var(--cyan)}.nbhd-chip b{display:block;font-family:'Space Grotesk',sans-serif;font-size:17px;margin-bottom:4px}.nbhd-chip span{font-size:14px;color:var(--gray)}
+@media(max-width:900px){.nbhd-grid{grid-template-columns:1fr 1fr}}@media(max-width:560px){.nbhd-grid{grid-template-columns:1fr}}
